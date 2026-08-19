@@ -336,7 +336,6 @@ class DocumentSegmenter:
                         segments.append(segment)
                 
                 # Start new segment
-                current_level = len(header_match.group(1))
                 current_header = header_match.group(2).strip()
                 current_segment = [line]
             else:
@@ -1260,7 +1259,7 @@ async def analyze_and_segment_document(paper_dir: str, force_refresh: bool = Fal
                 # Remove corrupted index file and continue with new analysis
                 try:
                     os.remove(index_file_path)
-                except:
+                except OSError:
                     pass
         
         # Read document content
