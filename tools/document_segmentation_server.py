@@ -1528,7 +1528,7 @@ def _calculate_enhanced_keyword_score(segment: DocumentSegment, keywords: List[s
             frequency_score = min(0.2, content_matches * 0.05)
             
             # Check if in important position (first 25% of content)
-            early_content = content_lower[:len(content_lower)//4]
+            _ = content_lower[:len(content_lower)//4]
             if keyword_lower in early_content:
                 frequency_score += 0.1
             
