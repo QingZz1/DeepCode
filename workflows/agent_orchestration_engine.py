@@ -758,9 +758,14 @@ async def orchestrate_document_preprocessing_agent(
     Orchestrate adaptive document preprocessing with intelligent segmentation control.
 
     This agent autonomously determines whether to use document segmentation based on
-    configuration settings and document size, then applies the appropriate processing strategy.
+    configuration settings and document size, then applies the appropriate processing
+    strategy.
 
     Args:
+        dir_info: A dictionary containing directory information with the following keys:
+            - 'id': A unique identifier for the directory.
+            - 'name': The name of the directory.
+            - 'path': The full path to the directory.
         dir_info: Workspace infrastructure metadata
         logger: Logger instance for preprocessing tracking
 
