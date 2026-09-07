@@ -90,7 +90,9 @@ class CLIInterface:
             print(f"{Colors.OKGREEN}✅ Document segmentation configuration updated{Colors.ENDC}")
 
         except Exception as e:
-            print(f"{Colors.WARNING}⚠️ Failed to update segmentation config: {str(e)}{Colors.ENDC}")
+            print(
+                f"{Colors.WARNING}⚠️ Failed to update segmentation config: {str(e)}{Colors.ENDC}"
+            )
 
     def _init_tkinter(self):
         """Initialize tkinter availability check"""
